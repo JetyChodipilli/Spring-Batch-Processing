@@ -29,7 +29,6 @@ id,name,email
 1,John Doe,john.doe@example.com
 2,Jane Smith,jane.smith@example.com
 
-Project Structure
 src/main/java/com/ccp/
 ├── config/
 │   └── BatchConfig.java        # Configures Spring Batch job, step, reader, processor, and writer
@@ -46,7 +45,6 @@ src/main/java/com/ccp/
 src/main/resources/
 ├── data.csv                   # Input CSV file
 └── application.properties     # Application configuration
-
 Setup Instructions
 
 Clone the Repository:
